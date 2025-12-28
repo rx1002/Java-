@@ -5,5 +5,3 @@ public class Tutorial7 {
 			System.out.println("Learning Git in Java......");
 		}
 	}
-
-
